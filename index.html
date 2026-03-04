@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Game Source Finder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-900 text-white">
+
+<div class="flex min-h-screen">
+
+    <aside class="w-64 bg-gray-800 p-6 space-y-6">
+        <div class="text-2xl font-bold text-blue-400">🎮 SOURCE FINDER</div>
+
+        <button onclick="navigate('games')" class="nav-btn">Games</button>
+        <button onclick="navigate('search')" class="nav-btn">Search</button>
+        <button onclick="navigate('support')" class="nav-btn">Support</button>
+    </aside>
+
+    <main class="flex-1 p-8">
+
+        <section id="games">
+            <h1 class="text-3xl font-bold mb-6">All Games</h1>
+            <div id="game-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </section>
+
+        <section id="search" class="hidden">
+            <h1 class="text-3xl font-bold mb-6">Search</h1>
+            <input id="searchInput" type="text" placeholder="Search game..."
+                   class="p-3 w-full max-w-md mb-6 text-black rounded">
+
+            <div id="search-results" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </section>
+
+        <section id="support" class="hidden">
+            <h1 class="text-3xl font-bold mb-6">Support</h1>
+            <a href="https://wa.me/243907266725" target="_blank"
+               class="bg-blue-500 px-6 py-3 rounded">Contact WhatsApp</a>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
